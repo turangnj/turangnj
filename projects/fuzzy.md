@@ -9,3 +9,5 @@ The deck uses a validated, structured representation. The editor and export code
 The project also includes a deterministic demo path. It lets a reviewer evaluate the editor and export workflow without setting up an external model.
 
 **Stack** · Next.js, React, TypeScript, Zod, PptxGenJS
+
+[Source code and setup](https://github.com/Turan-Fd/fuzzy-ai)

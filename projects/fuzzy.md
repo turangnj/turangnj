@@ -10,4 +10,4 @@ The project also includes a deterministic demo path. It lets a reviewer evaluate
 
 **Stack** · Next.js, React, TypeScript, Zod, PptxGenJS
 
-[Source code and setup](https://github.com/Turan-Fd/fuzzy-ai)
+[Source code and setup](https://github.com/turangnj/fuzzy-ai)

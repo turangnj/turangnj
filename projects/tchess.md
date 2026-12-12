@@ -10,4 +10,4 @@ Board recognition is experimental. Stockfish is installed separately, and the Ma
 
 **Stack** · Tauri, TypeScript, Rust, Python, Stockfish UCI
 
-[Source code and setup](https://github.com/Turan-Fd/tchess)
+[Source code and setup](https://github.com/turangnj/tchess)

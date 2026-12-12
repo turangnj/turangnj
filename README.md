@@ -1,15 +1,44 @@
 # Turan Quliyev
 
-I’m a second-year Information Technology student at Azerbaijan Technological University. I build full-stack applications and enjoy working through the details that connect a user interface to the system behind it.
+![Software portfolio · Full-stack developer · Azerbaijan Technological University](assets/portfolio.jpg)
+
+I’m a second-year Information Technology student at Azerbaijan Technological University. I build applications across the interface and the server, from a slide editor that exports PowerPoint files to an Android music client with its own catalog gateway.
+
+[Selected projects](#selected-projects) · [University work](#university-work) · [Repositories](https://github.com/turangnj?tab=repositories)
 
 ## Selected projects
 
-| Project | What I built | Stack | Source |
-| --- | --- | --- | --- |
-| [Fuzzy](projects/fuzzy.md) | A presentation builder that takes a brief through slide editing and PowerPoint export. | Next.js · TypeScript · PptxGenJS | [Repository](https://github.com/Turan-Fd/fuzzy-ai) |
-| [Lyvora](projects/lyvora.md) | An Android music prototype with browsing, playback and lyrics, backed by a small Node.js gateway. | Kotlin · Jetpack Compose · Node.js | [Repository](https://github.com/Turan-Fd/lyvora) |
-| [TCHESS](projects/tchess.md) | An Azerbaijani-language chess analysis prototype with a desktop interface and a separate analysis worker. | Tauri · TypeScript · Python | [Repository](https://github.com/Turan-Fd/tchess) |
-| [University Assistant](projects/university-assistant.md) | A university Q&A prototype with Azerbaijani-language chat, admissions information and voice input. | PHP · JavaScript | |
-| [University Inventory](projects/university-inventory.md) | An inventory management prototype covering physical locations, assignments, transfers and audits. | PHP · MySQL · QR codes | |
+### Fuzzy
 
-I also maintain [Elixir](https://github.com/Turan-Fd/Elixir), a learning community with course, assignment and discussion features.
+From a presentation brief to an editable slide deck. The generator, editor and PowerPoint exporter use the same validated deck structure. A built-in demo lets you try the editor without a model API key.
+
+*Next.js · TypeScript · Zod · PptxGenJS*
+
+[Source code](https://github.com/turangnj/fuzzy-ai) · [How it works](projects/fuzzy.md)
+
+[![Illustrated cover, outline and summary slide layouts for Fuzzy](assets/fuzzy-layouts.jpg)](projects/fuzzy.md)
+
+### Lyvora
+
+An Android music prototype with discovery, a persistent mini-player and a dedicated lyrics view. A Node.js gateway handles catalog and lyrics requests so the app can use a single service interface.
+
+*Kotlin · Jetpack Compose · Node.js*
+
+[Source code](https://github.com/turangnj/lyvora) · [How it works](projects/lyvora.md)
+
+[![Lyvora Android screenshots showing the discovery feed, mini-player and album view](assets/lyvora-screens.jpg)](projects/lyvora.md)
+
+### TCHESS
+
+An Azerbaijani-language Windows prototype for chess analysis. The Tauri interface passes board positions to a Python worker, which talks to Stockfish through UCI and returns moves in chess notation.
+
+*Tauri · TypeScript · Python · Stockfish*
+
+[Source code](https://github.com/turangnj/tchess) · [How it works](projects/tchess.md)
+
+## University work
+
+- **[University Assistant](projects/university-assistant.md)** — Azerbaijani-language Q&A with admissions lookups and voice input.
+- **[University Inventory](projects/university-inventory.md)** — Equipment tracking across buildings and rooms, with transfers, QR labels and audits.
+
+I also work on [Elixir](https://github.com/turangnj/Elixir), a learning community for courses, assignments and discussion.
